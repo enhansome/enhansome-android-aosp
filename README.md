@@ -2,9 +2,9 @@
 
 > A collection of Android AOSP system (Android Open Source Project) and ROM development related resources.
 
-This collection does not concern the development of application, there is a awesome list concerning this case at [JStumpp/awesome-android](https://github.com/JStumpp/awesome-android#readme) ⭐ 12,509 | 🐛 3 | 📅 2026-11-22.
+This collection does not concern the development of application, there is a awesome list concerning this case at [JStumpp/awesome-android](https://github.com/JStumpp/awesome-android#readme) ⭐ 12,579 | 🐛 0 | 📅 2027-01-01.
 
-Inspired by many awesome list like [sindresorhus/awesome](https://github.com/sindresorhus/awesome) ⭐ 546,786 | 🐛 102 | 📅 2026-09-02.
+Inspired by many awesome list like [sindresorhus/awesome](https://github.com/sindresorhus/awesome) ⭐ 562,388 | 🐛 101 | 📅 2026-09-02.
 
 **This project is in work in progress !!! Some links may be not valid or not so useful.**
 
@@ -280,7 +280,7 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 
 ##### Automation
 
-* [Use Github Action to compile Recovery](https://github.com/CaptainThrowback/Action-Recovery-Builder) ⭐ 32 | 🐛 6 | 🌐 Shell | 📅 2024-10-03
+* [Use Github Action to compile Recovery](https://github.com/CaptainThrowback/Action-Recovery-Builder) ⭐ 33 | 🐛 6 | 🌐 Shell | 📅 2024-10-03
 
 #### Device tree
 
@@ -328,7 +328,7 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 
 #### Kernel
 
-* [Compiling an Android kernel with Clang](https://github.com/nathanchance/android-kernel-clang) ⭐ 326 | 🐛 4 | 📅 2022-07-19
+* [Compiling an Android kernel with Clang](https://github.com/nathanchance/android-kernel-clang) ⭐ 325 | 🐛 4 | 📅 2022-07-19
 * [Linux kernel merge notes](https://github.com/android-linux-stable/notes) ⚠️ Archived
 * [Android kernel from scratch using latest stable from kernel.org?](https://stackoverflow.com/questions/29121136/android-kernel-from-scratch-using-latest-stable-from-kernel-org)
 * [The Linux Kernel : Rebasing and merging](https://docs.kernel.org/maintainer/rebasing-and-merging.html)
@@ -435,7 +435,7 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 * [Getting ADB root access on a Tolino](https://cweiske.de/tagebuch/android-root-adb.htm)
 * [Patching the adb daemon to run as root](https://harrisonsand.com/posts/patching-adb-root/)
 * [Intro to Android App Reverse Engineering workshop](https://www.ragingrock.com/AndroidAppRE/)
-  * [Github](https://github.com/maddiestone/AndroidAppRE) ⭐ 1,574 | 🐛 5 | 📅 2024-04-10
+  * [Github](https://github.com/maddiestone/AndroidAppRE) ⭐ 1,578 | 🐛 5 | 📅 2024-04-10
 * Android Attributes
   * [Value](https://www.temblast.com/ref/attrvalue.htmh)
   * [Name](ttps://www.temblast.com/ref/attrname.htm)
@@ -715,9 +715,9 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 
 ##### TWRP
 
-* [Android.mk : a set of tag](https://github.com/TeamWin/android_bootable_recovery/blob/android-12.1/Android.mk) ⭐ 1,739 | 🐛 312 | 🌐 C++ | 📅 2026-11-02
+* [Android.mk : a set of tag](https://github.com/TeamWin/android_bootable_recovery/blob/android-12.1/Android.mk) ⭐ 1,744 | 🐛 310 | 🌐 C++ | 📅 2026-12-25
 * [How generate TWRP with TwrpBuilder](https://github.com/TwrpBuilder/twrpbuilder_tree_generator/wiki) ⭐ 125 | 🐛 4 | 🌐 Java | 📅 2023-07-12
-* [TWRP standard device files for Qualcomm SoCs decryption](https://github.com/TeamWin/android_device_qcom_twrp-common) ⭐ 59 | 🐛 1 | 🌐 Shell | 📅 2025-02-22
+* [TWRP standard device files for Qualcomm SoCs decryption](https://github.com/TeamWin/android_device_qcom_twrp-common) ⭐ 60 | 🐛 1 | 🌐 Shell | 📅 2025-02-22
 * [How to create twrp device tree from scratch](https://www.youtube.com/playlist?list=PLsljP0DCGt1EBN4X-NR3-oS6f1NYxLLQA)
 * [How to DIY Port TWRP for Android](https://appuals.com/how-to-diy-port-twrp-for-android/)
 * [How to compile TWRP from source step by step](https://forum.xda-developers.com/t/guide-noob-friendly-how-to-compile-twrp-from-source-step-by-step.3404024/)
@@ -772,14 +772,14 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 
 #### Bash & shell
 
-*There is also an awesome list with more resources : [awesome-shell](https://github.com/alebcay/awesome-shell#readme) ⭐ 38,060 | 🐛 197 | 📅 2025-08-28*.
+*There is also an awesome list with more resources : [awesome-shell](https://github.com/alebcay/awesome-shell#readme) ⭐ 38,181 | 🐛 205 | 📅 2025-08-28*.
 
 * [Bash Commands and Tips for Beginners to Experts](https://dev.to/awwsmm/101-bash-commands-and-tips-for-beginners-to-experts-30je)
 * [Linux](https://www.youtube.com/playlist?list=PLRJ9-cX1yE1m0G44PfLl8eK_gt_dXd8Ay)
 
 #### Git, Gerrit & merging
 
-*There is also awesome lists with more resources : [awesome-git](https://github.com/dictcp/awesome-git#readme) ⭐ 2,985 | 🐛 143 | 📅 2026-10-23, [Git and Git Flow Cheat Sheet](https://github.com/arslanbilal/git-cheat-sheet#readme) ⭐ 7,500 | 🐛 0 | 📅 2026-11-05 and [git-tips](https://github.com/git-tips/tips#readme) ⭐ 21,722 | 🐛 5 | 🌐 JavaScript | 📅 2026-10-31.*
+*There is also awesome lists with more resources : [awesome-git](https://github.com/dictcp/awesome-git#readme) ⭐ 3,002 | 🐛 178 | 📅 2026-10-23, [Git and Git Flow Cheat Sheet](https://github.com/arslanbilal/git-cheat-sheet#readme) ⭐ 7,505 | 🐛 0 | 📅 2026-12-25 and [git-tips](https://github.com/git-tips/tips#readme) ⭐ 21,708 | 🐛 5 | 🌐 JavaScript | 📅 2026-10-31.*
 
 * [How AOSP Security Patches are merged into Android Custom ROMs?](https://adityatelange.in/blog/aosp/merge-security-patches-aosp/)
 * [How-To Cherry-Pick Features for your ROM (both Github and Gerrit)](https://forum.xda-developers.com/t/guide-how-to-cherry-pick-features-for-your-rom-both-github-and-gerrit.2763236/)
@@ -908,11 +908,11 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 ### General
 
 * [firehorse](https://github.com/alephsecurity/firehorse) ⭐ 418 | 🐛 9 | 🌐 Python | 📅 2018-01-23 - Research & Exploitation framework for Qualcomm EDL Firehose programmers
-* [aosp-merger](https://github.com/LineageOS/scripts/tree/master/aosp-merger) ⭐ 108 | 🐛 0 | 🌐 Python | 📅 2026-11-26
+* [aosp-merger](https://github.com/LineageOS/scripts/tree/master/aosp-merger) ⭐ 109 | 🐛 0 | 🌐 Python | 📅 2026-12-30
 * [ADBTouchScreenControl](https://forum.xda-developers.com/t/tool-windows-control-a-device-with-a-broken-screen-now-with-touchscreen-support.2786395/) \[[source](https://github.com/kjanku1/ADBTouchScreenControl) ⭐ 108 | 🐛 3 | 🌐 Visual Basic | 📅 2015-08-27] - Control a device with a broken screen.
 * [DroidFlasher](https://github.com/ZorgeR/DroidFlasher) ⭐ 105 | 🐛 3 | 🌐 Java | 📅 2022-11-27
-* [Projekt Scribt](https://github.com/ScriBt/ScriBt) ⭐ 98 | 🐛 0 | 🌐 Shell | 📅 2019-04-07 ([XDA thread](https://forum.xda-developers.com/t/guide-tool-linux-projekt-scribt-v2-2-1-build-a-rom-newbie-friendly.3503018/)) - ROM envsetup, sync and build script for learning developers.
-* [ROM2box](https://forum.xda-developers.com/t/tool-rom2box-all-in-one-frp-flashing-unlocking-tool.4477349/) \[[sources](https://github.com/jeck24India/ROM2boxGUI) ⭐ 71 | 🐛 2 | 🌐 C# | 📅 2026-06-11] - All in one FRP, Flashing & unlocking tool.
+* [Projekt Scribt](https://github.com/ScriBt/ScriBt) ⭐ 97 | 🐛 0 | 🌐 Shell | 📅 2019-04-07 ([XDA thread](https://forum.xda-developers.com/t/guide-tool-linux-projekt-scribt-v2-2-1-build-a-rom-newbie-friendly.3503018/)) - ROM envsetup, sync and build script for learning developers.
+* [ROM2box](https://forum.xda-developers.com/t/tool-rom2box-all-in-one-frp-flashing-unlocking-tool.4477349/) \[[sources](https://github.com/jeck24India/ROM2boxGUI) ⭐ 72 | 🐛 2 | 🌐 C# | 📅 2026-06-11] - All in one FRP, Flashing & unlocking tool.
 * [edlrooter](https://github.com/alephsecurity/edlrooter) ⭐ 50 | 🐛 1 | 🌐 Shell | 📅 2018-01-25 - Root exploit for Google Nexus 6 using a leaked Qualcomm Emergency Download (EDL) Mode programmer.
 * [Android MADkitchen (careful!)](https://androidforums.com/threads/introducing-android-mad-kitchen.1294651/) [(virustotal)](https://www.virustotal.com/gui/file-analysis/ODAwNWVlNjc4MTc0OTI3ODhiMDM2ZmVmODJmN2FhYmY6MTY3NzA2MzAxNw==) - Fork of the ASSAYYED KITCHEN for Windows (be careful).
 * [ASSAYYED KITCHEN](https://forum.xda-developers.com/t/best-android-roms-apks-file_systems-editor-assayyed_kitchen.3410545/) [(direct link)](https://mega.nz/#!fAIkBZKQ!aS-9yNL9GKgVzgJd9C5DWJtjD_fNM6bHTiz-1KnsydA) - A set of tool for cooking Android on Windows.
@@ -944,21 +944,21 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 
 ### Generator
 
-* [twrpdtgen](https://github.com/twrpdtgen/twrpdtgen) ⭐ 910 | 🐛 18 | 🌐 Jinja | 📅 2026-10-24 [(doc)](https://github.com/twrpdtgen/twrpdtgen/wiki) ⭐ 910 | 🐛 18 | 🌐 Jinja | 📅 2026-10-24 - Create a TWRP device tree only from an Android recovery stock image ROM.
-* [aospdtgen](https://github.com/sebaubuntu-python/aospdtgen) ⭐ 355 | 🐛 8 | 🌐 Python | 📅 2026-10-25 - Create a LineageOS-compatible device tree from an Android stock ROM dump made with dumpyara.
+* [twrpdtgen](https://github.com/twrpdtgen/twrpdtgen) ⭐ 911 | 🐛 18 | 🌐 Jinja | 📅 2026-10-24 [(doc)](https://github.com/twrpdtgen/twrpdtgen/wiki) ⭐ 911 | 🐛 18 | 🌐 Jinja | 📅 2026-10-24 - Create a TWRP device tree only from an Android recovery stock image ROM.
+* [aospdtgen](https://github.com/sebaubuntu-python/aospdtgen) ⭐ 359 | 🐛 9 | 🌐 Python | 📅 2026-10-25 - Create a LineageOS-compatible device tree from an Android stock ROM dump made with dumpyara.
 * [TwrpBuilder](https://github.com/TwrpBuilder/twrpbuilder_tree_generator) ⭐ 125 | 🐛 4 | 🌐 Java | 📅 2023-07-12 - Generate twrp device tree just using recovery.img and build.prop.
 
 ### Extractor/Repack/Patcher
 
-* [apktool](https://ibotpeaches.github.io/Apktool/) \[[sources](https://github.com/iBotPeaches/Apktool) ⭐ 27,460 | 🐛 78 | 🌐 Java | 📅 2026-12-01]
-* [apk.sh](https://forum.xda-developers.com/t/apk-sh-makes-reverse-engineering-android-apps-easier.4513735/) \[[sources](https://github.com/ax/apk.sh) ⭐ 3,872 | 🐛 9 | 🌐 Shell | 📅 2026-01-26] - Makes reverse engineering Android apps easier.
-* [AnyKernel3](https://forum.xda-developers.com/t/dev-template-anykernel3-easily-mod-rom-ramdisk-pack-image-gz-flashable-zip.2670512/) \[[sources](https://github.com/osm0sis/AnyKernel3/) ⭐ 1,490 | 🐛 0 | 🌐 Shell | 📅 2026-10-27/[download](https://github.com/osm0sis/AnyKernel3/archive/master.zip) ⭐ 1,490 | 🐛 0 | 🌐 Shell | 📅 2026-10-27] Flashable Zip Template for Kernel Releases with Ramdisk Modifications.
-* [simg2img](https://github.com/anestisb/android-simg2img) ⭐ 848 | 🐛 14 | 🌐 C++ | 📅 2025-04-22 - Convert Android sparse images to raw images.
-* [mkbootimg\_tools](https://github.com/xiaolu/mkbootimg_tools) ⭐ 593 | 🐛 14 | 🌐 Shell | 📅 2020-01-01 \[[help](https://forum.xda-developers.com/t/development-mkbootimg-tools.2895954/)]
+* [apktool](https://ibotpeaches.github.io/Apktool/) \[[sources](https://github.com/iBotPeaches/Apktool) ⭐ 27,778 | 🐛 76 | 🌐 Java | 📅 2026-12-31]
+* [apk.sh](https://forum.xda-developers.com/t/apk-sh-makes-reverse-engineering-android-apps-easier.4513735/) \[[sources](https://github.com/ax/apk.sh) ⭐ 3,877 | 🐛 9 | 🌐 Shell | 📅 2026-01-26] - Makes reverse engineering Android apps easier.
+* [AnyKernel3](https://forum.xda-developers.com/t/dev-template-anykernel3-easily-mod-rom-ramdisk-pack-image-gz-flashable-zip.2670512/) \[[sources](https://github.com/osm0sis/AnyKernel3/) ⭐ 1,504 | 🐛 0 | 🌐 Shell | 📅 2026-10-27/[download](https://github.com/osm0sis/AnyKernel3/archive/master.zip) ⭐ 1,504 | 🐛 0 | 🌐 Shell | 📅 2026-10-27] Flashable Zip Template for Kernel Releases with Ramdisk Modifications.
+* [simg2img](https://github.com/anestisb/android-simg2img) ⭐ 849 | 🐛 13 | 🌐 C++ | 📅 2025-04-22 - Convert Android sparse images to raw images.
+* [mkbootimg\_tools](https://github.com/xiaolu/mkbootimg_tools) ⭐ 594 | 🐛 14 | 🌐 Shell | 📅 2020-01-01 \[[help](https://forum.xda-developers.com/t/development-mkbootimg-tools.2895954/)]
 * [LazyFlasher](https://forum.xda-developers.com/t/zip-lazyflasher-the-swiss-army-knife-of-flashing-custom-kernels.3549210/) \[[sources](https://github.com/jcadduono/lazyflasher) ⭐ 236 | 🐛 7 | 🌐 Shell | 📅 2019-11-12] - the swiss army knife of flashing custom kernels.
 * [IMG Patch Tools](https://github.com/erfanoabdi/imgpatchtools) ⭐ 200 | 🐛 7 | 🌐 C++ | 📅 2023-10-12
 * [abootimg](https://github.com/ggrandou/abootimg) ⭐ 151 | 🐛 9 | 🌐 C | 📅 2022-08-18 - Manipulate Android boot images.
-* [Firmware\_extractor](https://github.com/erfanoabdi/Firmware_extractor) ⭐ 78 | 🐛 2 | 🌐 Python | 📅 2021-03-05
+* [Firmware\_extractor](https://github.com/erfanoabdi/Firmware_extractor) ⭐ 79 | 🐛 2 | 🌐 Python | 📅 2021-03-05
 * [Firmware Extraction](https://github.com/Akianonymus/Firmware_Extraction) ⭐ 58 | 🐛 1 | 🌐 Python | 📅 2019-04-27 - Regroupment of available firmware extractors.
 * [Android System Extraction and Repack Tool](https://forum.xda-developers.com/t/dev-tool-linux-android-system-extraction-and-repack-tool.3588311/) \[[sources](https://github.com/iykex/android_system_extraction_and_repack_tool) ⭐ 35 | 🐛 0 | 🌐 Shell | 📅 2017-11-17/[download](https://github.com/iykex/android_system_extraction_and_repack_tool/releases/tag/v1.5) ⭐ 35 | 🐛 0 | 🌐 Shell | 📅 2017-11-17]
 * [Android Deodexer](https://github.com/Akianonymus/Android_deodexer) ⭐ 26 | 🐛 0 | 🌐 Shell | 📅 2020-10-01 - For deodex odexed android firmwares.
@@ -982,7 +982,7 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 * [payload\_dumper.py](https://gist.github.com/ius/42bd02a5df2226633a342ab7a9c60f15)
 * [IDA](https://hex-rays.com/ida-free/) \[[Pro](https://hex-rays.com/ida-pro/)]
 * [APK-Patcher](https://forum.xda-developers.com/t/dev-template-apk-patcher-easily-mod-apks-from-recovery-flashable-zip.3298945/) - Flashable Zip Template for Modifying System APKs On-Device from Recovery.
-* [Jancox Tool Unpack Repack ROMs](https://forum.xda-developers.com/t/tool-linux-android-windows-jancox-tool-unpack-repack-roms.4068281/) \[sources [1](https://github.com/Wahyu6070/Jancox-tool-linux),[2](https://github.com/Wahyu6070/Jancox-tool-linux),[3](https://github.com/Wahyu6070/Jancox-tool-android) ⭐ 43 | 🐛 0 | 🌐 Rust | 📅 2026-09-30,[4](https://github.com/Wahyu6070/Jancox-Tool-Windows)/android,linux,windows/[download](https://wahyu6070.github.io/tools/jancox-tool)] - For unpacking and repacking ROMs.
+* [Jancox Tool Unpack Repack ROMs](https://forum.xda-developers.com/t/tool-linux-android-windows-jancox-tool-unpack-repack-roms.4068281/) \[sources [1](https://github.com/Wahyu6070/Jancox-tool-linux),[2](https://github.com/Wahyu6070/Jancox-tool-linux),[3](https://github.com/Wahyu6070/Jancox-tool-android) ⭐ 44 | 🐛 0 | 🌐 Rust | 📅 2026-09-30,[4](https://github.com/Wahyu6070/Jancox-Tool-Windows)/android,linux,windows/[download](https://wahyu6070.github.io/tools/jancox-tool)] - For unpacking and repacking ROMs.
 * [GNU Nano editor v2.2.6 for Android](https://forum.xda-developers.com/t/binary-gnu-nano-editor-v2-2-6-for-android.1530519/)
 * [Unpack Repack System.img & System.new.dat](https://forum.xda-developers.com/t/tool-windows-tool-unpack-repack-system-img-system-new-dat-no-cygwin-no-linux.3280740/)
 * [IMG Patch Tools](https://forum.xda-developers.com/t/dev-linux-osx-img-patch-tools-sdat2img-for-ota-zips.3640308/) - sdat2img for OTA zips.
@@ -990,33 +990,33 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 
 ### Kernel
 
-* [Toolchain build scripts](https://github.com/ClangBuiltLinux/tc-build) ⭐ 250 | 🐛 10 | 🌐 Python | 📅 2026-11-19 - A set of script for building kernel with LLCM, clang.
+* [Toolchain build scripts](https://github.com/ClangBuiltLinux/tc-build) ⭐ 247 | 🐛 10 | 🌐 Python | 📅 2026-12-22 - A set of script for building kernel with LLCM, clang.
 * [bldgcc](https://github.com/nathanchance/android-tools/blob/main/scripts/bldgcc) ⭐ 197 | 🐛 2 | 🌐 Shell | 📅 2021-08-03 - Builds GCC and binutils for exclusively building kernels.
-* [best-caf-kernel.py](https://github.com/LineageOS/scripts/blob/master/best-caf-kernel/best-caf-kernel.py) ⭐ 108 | 🐛 0 | 🌐 Python | 📅 2026-11-26 - Finding the best CAF tag for a vendor kernel.
-* [Kernel Rebaser Script](https://github.com/Sushrut1101/android-kernel-rebaser) ⭐ 37 | 🐛 0 | 🌐 Shell | 📅 2023-02-07 - Rebase an OEM kernel to Android Common Kernel base.
+* [best-caf-kernel.py](https://github.com/LineageOS/scripts/blob/master/best-caf-kernel/best-caf-kernel.py) ⭐ 109 | 🐛 0 | 🌐 Python | 📅 2026-12-30 - Finding the best CAF tag for a vendor kernel.
+* [Kernel Rebaser Script](https://github.com/Sushrut1101/android-kernel-rebaser) ⭐ 38 | 🐛 0 | 🌐 Shell | 📅 2023-02-07 - Rebase an OEM kernel to Android Common Kernel base.
 * [Kernel Buildinator](https://forum.xda-developers.com/t/tool-linux-kernel-buildinator-by-siddharth-bharadwaj.4069605/) \[[sources](https://github.com/SiddharthBharadwaj/Kernel_Buildinator) ⚠️ Archived] - Automating as much part as possible of Kernel compiling process.
 * [Automated Linux Kernel CVE Patcher](https://forum.xda-developers.com/t/tool-automated-linux-kernel-cve-patcher.4249547/)
 
 ### Blob & vendor
 
-* [Ghidra](https://ghidra-sre.org/) \[[sources](https://github.com/NationalSecurityAgency/ghidra) ⭐ 102,022 | 🐛 2,226 | 🌐 Java | 📅 2026-12-02] - A software reverse .engineering (SRE) framework
-* [radare2](https://github.com/radareorg/radare2) ⭐ 25,561 | 🐛 823 | 🌐 C | 📅 2026-12-03 - UNIX-like reverse engineering framework and command-line toolset.
-* [Bytecode Viewer](https://github.com/konloch/bytecode-viewer) ⭐ 15,730 | 🐛 103 | 🌐 Java | 📅 2026-10-30 - A lightweight user-friendly Java/Android Bytecode Viewer, Decompiler & More.
-* [gnirehtet](https://github.com/genymobile/gnirehtet) ⭐ 8,111 | 🐛 331 | 🌐 Java | 📅 2024-08-11 - Provides reverse tethering for Android.
-* [androguard](https://github.com/androguard/androguard) ⭐ 6,475 | 🐛 5 | 🌐 Python | 📅 2026-10-25 - Reverse engineering and pentesting for Android applications.
-* [Dobby](https://github.com/jmpews/Dobby) ⭐ 4,890 | 🐛 100 | 🌐 C++ | 📅 2025-01-26 - A lightweight, multi-platform, multi-architecture hook framework.
-* [APK Studio](https://vaibhavpandey.com/apkstudio/) \[[source](https://github.com/vaibhavpandeyvpz/apkstudio) ⭐ 4,766 | 🐛 5 | 🌐 C++ | 📅 2026-10-28] - IDE for reverse-engineering Android application packages.
-* [Simplify](https://github.com/calebfenton/simplify) ⭐ 4,687 | 🐛 33 | 🌐 Kotlin | 📅 2026-11-08 - Generic Android Deobfuscator.
-* [Uber Apk Signer](https://github.com/patrickfav/uber-apk-signer) ⭐ 2,824 | 🐛 12 | 🌐 Java | 📅 2023-10-30 - A tool that helps to sign, zip aligning and verifying multiple Android application packages.
-* [APKiD](https://github.com/rednaga/apkid) ⭐ 2,647 | 🐛 84 | 🌐 YARA | 📅 2026-12-03 - Gives you information about how an APK was made.
-* [Dexcalibur](https://github.com/frenchyeti/dexcalibur) ⭐ 1,196 | 🐛 38 | 🌐 TypeScript | 📅 2026-10-02 - An Android reverse engineering platform focus on instrumentation automation.
-* [androidre](https://github.com/cryptax/androidre) ⭐ 610 | 🐛 1 | 🌐 Reason | 📅 2026-11-10 - Reverse engineering Android.
-* [DumprX](https://github.com/DumprX/DumprX) ⭐ 254 | 🐛 2 | 🌐 Python | 📅 2026-07-30 - Firmware extractor based on dumpyara.
+* [Ghidra](https://ghidra-sre.org/) \[[sources](https://github.com/NationalSecurityAgency/ghidra) ⭐ 104,620 | 🐛 2,314 | 🌐 Java | 📅 2026-12-31] - A software reverse .engineering (SRE) framework
+* [radare2](https://github.com/radareorg/radare2) ⭐ 25,765 | 🐛 800 | 🌐 C | 📅 2027-01-01 - UNIX-like reverse engineering framework and command-line toolset.
+* [Bytecode Viewer](https://github.com/konloch/bytecode-viewer) ⭐ 15,752 | 🐛 105 | 🌐 Java | 📅 2026-10-30 - A lightweight user-friendly Java/Android Bytecode Viewer, Decompiler & More.
+* [gnirehtet](https://github.com/genymobile/gnirehtet) ⭐ 8,165 | 🐛 333 | 🌐 Java | 📅 2024-08-11 - Provides reverse tethering for Android.
+* [androguard](https://github.com/androguard/androguard) ⭐ 6,525 | 🐛 5 | 🌐 Python | 📅 2026-10-25 - Reverse engineering and pentesting for Android applications.
+* [Dobby](https://github.com/jmpews/Dobby) ⭐ 4,906 | 🐛 100 | 🌐 C++ | 📅 2025-01-26 - A lightweight, multi-platform, multi-architecture hook framework.
+* [APK Studio](https://vaibhavpandey.com/apkstudio/) \[[source](https://github.com/vaibhavpandeyvpz/apkstudio) ⭐ 4,787 | 🐛 1 | 🌐 C++ | 📅 2026-12-31] - IDE for reverse-engineering Android application packages.
+* [Simplify](https://github.com/calebfenton/simplify) ⭐ 4,701 | 🐛 33 | 🌐 Kotlin | 📅 2026-11-08 - Generic Android Deobfuscator.
+* [Uber Apk Signer](https://github.com/patrickfav/uber-apk-signer) ⭐ 2,841 | 🐛 12 | 🌐 Java | 📅 2023-10-30 - A tool that helps to sign, zip aligning and verifying multiple Android application packages.
+* [APKiD](https://github.com/rednaga/apkid) ⭐ 2,665 | 🐛 82 | 🌐 YARA | 📅 2026-12-26 - Gives you information about how an APK was made.
+* [Dexcalibur](https://github.com/frenchyeti/dexcalibur) ⭐ 1,199 | 🐛 38 | 🌐 TypeScript | 📅 2026-10-02 - An Android reverse engineering platform focus on instrumentation automation.
+* [androidre](https://github.com/cryptax/androidre) ⭐ 611 | 🐛 1 | 🌐 Reason | 📅 2026-11-10 - Reverse engineering Android.
+* [DumprX](https://github.com/DumprX/DumprX) ⭐ 255 | 🐛 0 | 🌐 Shell | 📅 2026-12-26 - Firmware extractor based on dumpyara.
 * [dumpyara](https://github.com/AndroidDumps/dumpyara) ⭐ 240 | 🐛 6 | 🌐 Shell | 📅 2025-07-31 - Dumping vendor and Android content of a device.
-* [aosp-missing-blobs](https://github.com/joshchoo/aosp-missing-blobs) ⭐ 215 | 🐛 0 | 🌐 Rust | 📅 2025-05-22 - Identify required blobs that are missing from AOSP ROM builds with dependencies.
-* [dumpyara (Python)](https://github.com/sebaubuntu-python/dumpyara) ⭐ 179 | 🐛 11 | 🌐 Python | 📅 2026-11-03 - Like dumpyara but code in Python.
+* [aosp-missing-blobs](https://github.com/joshchoo/aosp-missing-blobs) ⭐ 214 | 🐛 0 | 🌐 Rust | 📅 2025-05-22 - Identify required blobs that are missing from AOSP ROM builds with dependencies.
+* [dumpyara (Python)](https://github.com/sebaubuntu-python/dumpyara) ⭐ 178 | 🐛 11 | 🌐 Python | 📅 2026-11-03 - Like dumpyara but code in Python.
 * [Android-Blob-Utility](https://forum.xda-developers.com/t/blob-utility-for-aosp-based-roms.2794413/) [(sources)](https://github.com/JackpotClavin/Android-Blob-Utility) ⭐ 148 | 🐛 6 | 🌐 C | 📅 2020-07-09 - Easily find which proprietary blobs is needed.
-* [ldcheck](https://github.com/that1/ldcheck) ⭐ 32 | 🐛 0 | 🌐 Python | 📅 2025-02-09 - Check dependencies and missing for a blob file.
+* [ldcheck](https://github.com/that1/ldcheck) ⭐ 33 | 🐛 0 | 🌐 Python | 📅 2025-02-09 - Check dependencies and missing for a blob file.
 * [Apktool](https://forum.xda-developers.com/t/util-nov-24-2022-apktool-tool-for-reverse-engineering-apk-files.1755243/)
 * [Automated Device/Vendor Tree Deblobber](https://forum.xda-developers.com/t/tool-automated-device-vendor-tree-deblobber.4249559/)
 * [INZ APKTool](https://forum.gsmhosting.com/vbb/f831/inz-apktool-2-0-windows-gui-apk-tool-2722815/) - Easy and Small application for Decompiling/Recompiling APK, DEX and JAR files.
@@ -1030,8 +1030,8 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 
 ### Informations
 
-* [LibChecker](https://github.com/LibChecker/LibChecker) ⭐ 7,390 | 🐛 17 | 🌐 Kotlin | 📅 2026-12-03 ([f-droid](https://f-droid.org/packages/com.absinthe.libchecker/)/[playstore](https://play.google.com/store/apps/details?id=com.absinthe.libchecker)) - View the third-party libraries used by applications in your device.
-* [TrustDevice-Android](https://github.com/trustdecision/trustdevice-android) ⭐ 487 | 🐛 4 | 🌐 Kotlin | 📅 2026-07-24 [(izzyondroid)](https://apt.izzysoft.de/fdroid/index/apk/com.trustdevice.android)- Get informations about security and other.
+* [LibChecker](https://github.com/LibChecker/LibChecker) ⭐ 7,464 | 🐛 17 | 🌐 Kotlin | 📅 2026-12-31 ([f-droid](https://f-droid.org/packages/com.absinthe.libchecker/)/[playstore](https://play.google.com/store/apps/details?id=com.absinthe.libchecker)) - View the third-party libraries used by applications in your device.
+* [TrustDevice-Android](https://github.com/trustdecision/trustdevice-android) ⭐ 490 | 🐛 4 | 🌐 Kotlin | 📅 2026-07-24 [(izzyondroid)](https://apt.izzysoft.de/fdroid/index/apk/com.trustdevice.android)- Get informations about security and other.
 * [Codec Info](https://github.com/Parseus/codecinfo) ⚠️ Archived ([playstore](https://play.google.com/store/apps/details?id=com.parseus.codecinfo)/[izzyondroid](https://apt.izzysoft.de/fdroid/index/apk/com.parseus.codecinfo)) - Detailed listing of multimedia codecs on your Android device.
 * [SysInfo](https://github.com/kl3jvi/sysinfo_app) ⭐ 79 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-29 ([izzyondroid](https://apt.izzysoft.de/fdroid/index/apk/com.kl3jvi.sysinfo)) - Simple and powerful application that gives you complete information about your mobile device.
 * [Devstat](https://ianfield.com/DevStat/) ([source](https://github.com/IanField90/DevStat) ⭐ 21 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-24/[izzyondroid](https://apt.izzysoft.de/fdroid/index/apk/uk.co.ianfield.devstat)) - Help you debug a number device issues like identifying various features you request in your AndroidManifest.xml.
@@ -1046,18 +1046,18 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 
 ### Debugging
 
-* [Tinker](https://github.com/tencent/tinker) ⭐ 17,681 | 🐛 570 | 🌐 Java | 📅 2026-11-27 - A hot-fix solution library for Android, it supports dex, library and resources update without reinstalling apk.
-* [PID Cat](https://github.com/JakeWharton/pidcat) ⭐ 4,955 | 🐛 66 | 🌐 Python | 📅 2024-05-10 - Only display log messages coming from a specific application.
+* [Tinker](https://github.com/tencent/tinker) ⭐ 17,682 | 🐛 571 | 🌐 Java | 📅 2026-12-08 - A hot-fix solution library for Android, it supports dex, library and resources update without reinstalling apk.
+* [PID Cat](https://github.com/JakeWharton/pidcat) ⭐ 4,950 | 🐛 66 | 🌐 Python | 📅 2024-05-10 - Only display log messages coming from a specific application.
 * [reverse-hal.sh](https://github.com/phhusson/treble_experimentations/blob/master/vendor-HAL/reverse-hal.sh) ⚠️ Archived
-* [drmemory](https://github.com/dynamorio/drmemory) ⭐ 2,757 | 🐛 1,048 | 🌐 C | 📅 2025-12-13 - Memory Debugger for Windows, Linux, Mac, and Android.
-* [LiME - Linux Memory Extractor](https://github.com/504ensicslabs/lime) ⭐ 2,065 | 🐛 36 | 🌐 C | 📅 2026-04-05 - A Loadable Kernel Module (LKM) which allows for volatile memory acquisition from Linux and Linux-based devices, such as Android.
-* [SysLog](https://github.com/Tortel/SysLog) ⭐ 302 | 🐛 13 | 🌐 Java | 📅 2026-05-30 \[[f-droid](https://f-droid.org/packages/com.tortel.syslog/)/[playstore](https://play.google.com/store/apps/details?id=com.tortel.syslog)]
+* [drmemory](https://github.com/dynamorio/drmemory) ⭐ 2,759 | 🐛 1,049 | 🌐 C | 📅 2026-12-12 - Memory Debugger for Windows, Linux, Mac, and Android.
+* [LiME - Linux Memory Extractor](https://github.com/504ensicslabs/lime) ⭐ 2,071 | 🐛 36 | 🌐 C | 📅 2026-04-05 - A Loadable Kernel Module (LKM) which allows for volatile memory acquisition from Linux and Linux-based devices, such as Android.
+* [SysLog](https://github.com/Tortel/SysLog) ⭐ 306 | 🐛 13 | 🌐 Java | 📅 2026-05-30 \[[f-droid](https://f-droid.org/packages/com.tortel.syslog/)/[playstore](https://play.google.com/store/apps/details?id=com.tortel.syslog)]
 * [native-shim](https://github.com/rednaga/native-shim) ⭐ 181 | 🐛 0 | 🌐 C | 📅 2022-11-25 - A "shim" for loading native jni files for Android active debugging.
 * [Binder Explorer](https://github.com/opersys/binder-explorer-web) ⭐ 60 | 🐛 2 | 🌐 JavaScript | 📅 2023-10-03 - Represente Binder relations.
 * [Process Explorer web](https://github.com/opersys/process-explorer-web) ⭐ 57 | 🐛 0 | 🌐 JavaScript | 📅 2018-04-05 & [Process Explorer app](https://github.com/opersys/process-explorer-app) ⭐ 102 | 🐛 0 | 🌐 Java | 📅 2016-08-11 - Show current process graphicaly.
 * [Simple-ADB](https://forum.xda-developers.com/t/win-mac-linx-simple-adb.3417155/) ([sources](https://github.com/mhashim6/Simple-ADB) ⭐ 46 | 🐛 1 | 🌐 Java | 📅 2022-07-31) - ADB/Fastboot with a Graphical User Interface.
-* [SEParser](https://forum.xda-developers.com/t/tool-separser-facilitate-working-with-selinux-sepolicy.3909807/) \[[sources](https://github.com/andrwgldmn/SEcontexts_parser) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2023-03-05/[download](https://github.com/andrwgldmn/SEcontexts_parser/releases/tag/1.0) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2023-03-05] - Facilitate working with SELinux/SEPolicy.
 * [Alogview](https://github.com/flimberger/alogview) ⭐ 13 | 🐛 1 | 🌐 Go | 📅 2025-06-06 - A coloured log viewer for ADB logcat.
+* [SEParser](https://forum.xda-developers.com/t/tool-separser-facilitate-working-with-selinux-sepolicy.3909807/) \[[sources](https://github.com/andrwgldmn/SEcontexts_parser) ⭐ 13 | 🐛 0 | 🌐 Python | 📅 2023-03-05/[download](https://github.com/andrwgldmn/SEcontexts_parser/releases/tag/1.0) ⭐ 13 | 🐛 0 | 🌐 Python | 📅 2023-03-05] - Facilitate working with SELinux/SEPolicy.
 * [file-explorer web](https://github.com/opersys/file-explorer-web) ⭐ 5 | 🐛 0 | 🌐 JavaScript | 📅 2018-04-05 & [file-explorer app](https://github.com/opersys/file-explorer-app) ⭐ 11 | 🐛 0 | 🌐 Java | 📅 2016-08-11 - Exploring Android files with your computer.
 * [logcatTrimmer](https://ronaxdevil.github.io/logcatTrimmer/) \[[source](https://github.com/ronaxdevil/logcatTrimmer) ⭐ 3 | 🐛 0 | 🌐 HTML | 📅 2020-12-08] - Logcat Trimmer on Website rather than 'grep'.
 * [AIOlog](https://forum.xda-developers.com/t/tool-14th-dec-aiolog-all-in-one-android-logger-v0-5.1944776/) \[[sources](https://github.com/wcypierre/AIOlog) ⭐ 2 | 🐛 0 | 🌐 C++ | 📅 2013-01-21] - All in One Android Logger.
@@ -1120,7 +1120,7 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 
 ### Magisk
 
-* [TWRP A/B Retention Script Zip Module](https://forum.xda-developers.com/t/tools-zips-scripts-osm0sis-odds-and-ends-multiple-devices-platforms.2239421/page-102#post-77770683) \[[source](https://github.com/Magisk-Modules-Repo/twrp-keep) ⭐ 281 | 🐛 0 | 🌐 Shell | 📅 2026-08-08]
+* [TWRP A/B Retention Script Zip Module](https://forum.xda-developers.com/t/tools-zips-scripts-osm0sis-odds-and-ends-multiple-devices-platforms.2239421/page-102#post-77770683) \[[source](https://github.com/Magisk-Modules-Repo/twrp-keep) ⭐ 285 | 🐛 0 | 🌐 Shell | 📅 2026-08-08]
 
 ### Drivers
 
@@ -1148,7 +1148,7 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 
 #### LG
 
-* [LGLAF](https://forum.xda-developers.com/t/tool-docs-lg-download-mode-laf.3285946/) \[source [1](https://github.com/Lekensteyn/lglaf) ⭐ 157 | 🐛 46 | 🌐 Python | 📅 2022-09-10,[2](https://gitlab.com/runningnak3d/lglaf),[3](https://github.com/steadfasterX/lglaf) ⭐ 26 | 🐛 1 | 🌐 Python | 📅 2023-10-27] - Utility for communication with LG devices in Download Mode.
+* [LGLAF](https://forum.xda-developers.com/t/tool-docs-lg-download-mode-laf.3285946/) \[source [1](https://github.com/Lekensteyn/lglaf) ⭐ 158 | 🐛 46 | 🌐 Python | 📅 2022-09-10,[2](https://gitlab.com/runningnak3d/lglaf),[3](https://github.com/steadfasterX/lglaf) ⭐ 26 | 🐛 1 | 🌐 Python | 📅 2023-10-27] - Utility for communication with LG devices in Download Mode.
 * [LG-KDZ-dll-Tool/LGUP\_UI-fixer/LG-Kdz-downloader](https://forum.xda-developers.com/t/lg-tools-lg-kdz-dll-tool-lgup_ui-fixer-lg-kdz-downloader.3916444/) \[[sources](https://github.com/ehem/kdztools) ⭐ 95 | 🐛 18 | 🌐 Python | 📅 2021-02-11]
   * LG-KDZ-dll-Tool - for extracting that dll from a kdz package.
   * LGUP\_UI-fixer - Yet another little add-on for LGUP to do the same.
@@ -1157,14 +1157,14 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 
 #### MediaTek
 
-* [MTKClient](https://github.com/bkerler/mtkclient) ⭐ 1,650 | 🐛 89 | 🌐 Python | 📅 2026-11-25 \[[download](https://github.com/bkerler/mtkclient/releases) ⭐ 1,650 | 🐛 89 | 🌐 Python | 📅 2026-11-25] - MTK reverse engineering and flash tool.
+* [MTKClient](https://github.com/bkerler/mtkclient) ⭐ 1,835 | 🐛 113 | 🌐 Python | 📅 2026-11-25 \[[download](https://github.com/bkerler/mtkclient/releases) ⭐ 1,835 | 🐛 113 | 🌐 Python | 📅 2026-11-25] - MTK reverse engineering and flash tool.
   * [Guide](https://forum.xda-developers.com/t/guide-mtk-how-to-use-mtkclient-and-set-it-up.4509245/)
 * [SP Flash Tool](https://spflashtools.com/category/windows) [other source](https://spflashtool.com/)  - An application which mainly helps you to flash Stock ROM, Custom recovery and fixing in some extreme cases.
 * [SP MDT Tool](https://spmdttool.com/) \[potential virus!]
 * [SoftwareDownload Tool](https://www.hovatek.com/forum/thread-23709.html)
 * [MediaTek / MTK - Auth Bypass (SLA/DAA)](https://forum.xda-developers.com/t/mod-dev-mediatek-mtk-auth-bypass-sla-daa-utility.4232377/) \[[website](https://m929.ru/_pages/mtk_bypass.html#)] - bypass Serial Link Authentication and Download Agent Authentication on supported devices.
-  * [Bypass utility](https://github.com/MTK-bypass/bypass_utility) ⭐ 670 | 🐛 70 | 🌐 Python | 📅 2024-07-03
-  * [exploits\_collection](https://github.com/MTK-bypass/exploits_collection) ⭐ 384 | 🐛 35 | 📅 2021-08-07
+  * [Bypass utility](https://github.com/MTK-bypass/bypass_utility) ⭐ 673 | 🐛 70 | 🌐 Python | 📅 2024-07-03
+  * [exploits\_collection](https://github.com/MTK-bypass/exploits_collection) ⭐ 386 | 🐛 35 | 📅 2021-08-07
 * [MTK Droid Root & Tools](https://forum.xda-developers.com/t/util-win-mt65xx-mtk-droid-root-tools-mediatek-android-smartphone.2160490/)
 * [MTK Scatter Studio for Windows](https://forum.xda-developers.com/t/tool-mtk-scatter-studio-for-windows.3656506/)
 
@@ -1178,12 +1178,12 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 
 #### Samsung
 
-* [Heimdall](https://github.com/Benjamin-Dobell/Heimdall) ⭐ 3,159 | 🐛 259 | 🌐 C++ | 📅 2024-08-17 and [website](https://glassechidna.com.au/heimdall/) - A cross-platform open-source tool suite used to flash firmware onto Samsung devices.
-* [Bifrost](https://github.com/zacharee/SamloaderKotlin) ⭐ 1,698 | 🐛 6 | 🌐 Kotlin | 📅 2026-12-02 - Yet another firmware downloader for Samsung devices.
+* [Heimdall](https://github.com/Benjamin-Dobell/Heimdall) ⭐ 3,180 | 🐛 260 | 🌐 C++ | 📅 2024-08-17 and [website](https://glassechidna.com.au/heimdall/) - A cross-platform open-source tool suite used to flash firmware onto Samsung devices.
+* [Bifrost](https://github.com/zacharee/SamloaderKotlin) ⭐ 1,728 | 🐛 11 | 🌐 Kotlin | 📅 2026-12-02 - Yet another firmware downloader for Samsung devices.
 * [samloader](https://github.com/samloader/samloader) ⚠️ Archived - Download firmware for Samsung devices.
-* [frija](https://forum.xda-developers.com/t/tool-frija-samsung-firmware-downloader-checker.3910594/) [sources](https://github.com/SlackingVeteran/frija) ⭐ 771 | 🐛 0 | 📅 2026-05-22 - Download latest firmware for a Samsung device.
+* [frija](https://forum.xda-developers.com/t/tool-frija-samsung-firmware-downloader-checker.3910594/) [sources](https://github.com/SlackingVeteran/frija) ⭐ 775 | 🐛 0 | 📅 2026-05-22 - Download latest firmware for a Samsung device.
 * [Thor](https://forum.xda-developers.com/t/abandoned-thor-open-source-samsung-flash-tool-with-additinal-features.4453437/) \[[source](https://github.com/Samsung-Loki/thor) ⚠️ Archived/[download](https://nightly.link/Samsung-Loki/Thor/workflows/build/main)[documentation](https://samsung-loki.github.io/samsung-docs/)] - An alternative to well-known Heimdall.
-* [Freya](https://forum.xda-developers.com/t/tool-freya-v1-0-2-0-samsung-open-source-flash-tool.4518091/) \[[source](https://github.com/Alephgsm/Freya) ⭐ 100 | 🐛 2 | 🌐 C# | 📅 2025-04-27]
+* [Freya](https://forum.xda-developers.com/t/tool-freya-v1-0-2-0-samsung-open-source-flash-tool.4518091/) \[[source](https://github.com/Alephgsm/Freya) ⭐ 103 | 🐛 2 | 🌐 C# | 📅 2025-04-27]
 * [Akhil99's Samsung Firmware Extractor](https://forum.xda-developers.com/t/tool-script-linux-win10-akhil99s-samsung-firmware-extractor-beta.4162333/)
 * [FRP Removal Tool](https://forum.xda-developers.com/t/tool-samsung-your-frp-frp-removal-tool-updated-5-5-2020.4439497/)
 * [Odin](https://forum.xda-developers.com/t/patched-odin-3-13-1.3762572/)
@@ -1191,19 +1191,19 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 
 #### Sony
 
-* [Flashtool](https://forum.xda-developers.com/t/tool-update-04-09-2015-flashtool-version-0-9-19-10-windows-linux-mac.920746/) \[[sources](https://github.com/Androxyde/Flashtool) ⭐ 543 | 🐛 176 | 🌐 Java | 📅 2024-03-12/[website](https://flashtool.net/index.html)/[download](https://flashtool.net/download.html)] - An Xperia device flashing tool.
-* [anyxperia\_dumper](https://forum.xda-developers.com/t/tool-windows-linux-android-apple-unpack-any-sony-firmware-file.3530077/) \[[source](https://github.com/munjeni/anyxperia_dumper) ⭐ 37 | 🐛 0 | 🌐 C | 📅 2019-11-03] - Tool for dump any Sony Xperia image.
-* [Xflasher](https://forum.xda-developers.com/t/tool-xflasher-xperia-command-line-flasher-for-pre-2017-devices.2986634/) \[[sources](https://github.com/munjeni/xflasher) ⭐ 5 | 🐛 1 | 🌐 C | 📅 2019-11-03] - For flashing old xperia devices.
+* [Flashtool](https://forum.xda-developers.com/t/tool-update-04-09-2015-flashtool-version-0-9-19-10-windows-linux-mac.920746/) \[[sources](https://github.com/Androxyde/Flashtool) ⭐ 544 | 🐛 176 | 🌐 Java | 📅 2024-03-12/[website](https://flashtool.net/index.html)/[download](https://flashtool.net/download.html)] - An Xperia device flashing tool.
+* [anyxperia\_dumper](https://forum.xda-developers.com/t/tool-windows-linux-android-apple-unpack-any-sony-firmware-file.3530077/) \[[source](https://github.com/munjeni/anyxperia_dumper) ⭐ 38 | 🐛 0 | 🌐 C | 📅 2019-11-03] - Tool for dump any Sony Xperia image.
+* [Xflasher](https://forum.xda-developers.com/t/tool-xflasher-xperia-command-line-flasher-for-pre-2017-devices.2986634/) \[[sources](https://github.com/munjeni/xflasher) ⭐ 6 | 🐛 1 | 🌐 C | 📅 2019-11-03] - For flashing old xperia devices.
 * [UnSIN \~ SIN v3/v4/v5 Unpacker](https://forum.xda-developers.com/t/tool-unsin-sin-v3-v4-v5-unpacker-v1-13.3128106/) - An unpacker for Sony devices images.
 * [XperiFirm](https://forum.xda-developers.com/t/tool-xperifirm-xperia-firmware-downloader-v5-6-5.2834142/) - Download the current firmware for all Sony Xperia-line smartphones, tablets and accessories.
 
 #### Huawei (and Honor)
 
-* [PotatoNV](https://github.com/mashed-potatoes/PotatoNV) ⭐ 1,724 | 🐛 25 | 🌐 C# | 📅 2026-03-02 - Unlock bootloader for Huawei & Honor devices on Kirin SoC.
+* [PotatoNV](https://github.com/mashed-potatoes/PotatoNV) ⭐ 1,742 | 🐛 25 | 🌐 C# | 📅 2026-03-02 - Unlock bootloader for Huawei & Honor devices on Kirin SoC.
 
 #### Xiaomi
 
-* [Xiaomi Firmware Updater](https://forum.xda-developers.com/t/all-devices-xiaomi-firmware-updater-v5-auto-updated-daily.3741446/) \[[sources](https://github.com/XiaomiFirmwareUpdater/mi-firmware-updater) ⭐ 467 | 🐛 19 | 🌐 Python | 📅 2026-12-02]
+* [Xiaomi Firmware Updater](https://forum.xda-developers.com/t/all-devices-xiaomi-firmware-updater-v5-auto-updated-daily.3741446/) \[[sources](https://github.com/XiaomiFirmwareUpdater/mi-firmware-updater) ⭐ 471 | 🐛 2 | 🌐 Python | 📅 2026-12-15]
 * MiFlash
 * [XiaoMiTool V2](https://www.xiaomitool.com/V2/)
 * [Mi Flash Pro](https://miflashpro.com/)
@@ -1229,9 +1229,9 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 
 *You can use them as inspiration to create your own or find solutions*
 
-* [ShivamKumarJha/android\_tools (Github)](https://github.com/ShivamKumarJha/android_tools) ⭐ 751 | 🐛 3 | 🌐 Shell | 📅 2025-04-26 - Collection of scripts to help with Android ROM stuff.
-* [akhilnarang/scripts (Github)](https://github.com/akhilnarang/scripts) ⭐ 662 | 🐛 5 | 🌐 Shell | 📅 2026-05-01 - Some script useful for ROM development.
-* [LineageOS scripts](https://github.com/LineageOS/scripts) ⭐ 108 | 🐛 0 | 🌐 Python | 📅 2026-11-26
+* [ShivamKumarJha/android\_tools (Github)](https://github.com/ShivamKumarJha/android_tools) ⭐ 750 | 🐛 3 | 🌐 Shell | 📅 2025-04-26 - Collection of scripts to help with Android ROM stuff.
+* [akhilnarang/scripts (Github)](https://github.com/akhilnarang/scripts) ⭐ 661 | 🐛 0 | 🌐 Shell | 📅 2026-12-20 - Some script useful for ROM development.
+* [LineageOS scripts](https://github.com/LineageOS/scripts) ⭐ 109 | 🐛 0 | 🌐 Python | 📅 2026-12-30
 * [android\_helpful](https://github.com/hpnightowl/android_helpful) ⭐ 19 | 🐛 0 | 🌐 Python | 📅 2026-11-25
 * [Build scripts](https://github.com/JarlPenguin/releases) ⭐ 17 | 🐛 0 | 🌐 Shell | 📅 2025-01-18
 * [Android Build Environment Scripts](https://github.com/CyberJalagam/android_rom_building_scripts) ⭐ 14 | 🐛 0 | 🌐 Shell | 📅 2026-09-23
@@ -1408,7 +1408,7 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 ## GApps
 
 * [BiTGApps](https://bitgapps.github.io/)
-  * [Github](https://github.com/BiTGApps/BiTGApps) ⭐ 4 | 🐛 2 | 📅 2026-09-28
+  * [Github](https://github.com/BiTGApps/BiTGApps) ⭐ 7 | 🐛 2 | 📅 2026-09-28
   * [Documentation](https://bitgapps.github.io/docs/Home.html)
   * [FAQ](https://bitgapps.github.io/docs/FAQ.html)
   * [Download](https://bitgapps.github.io/latest.html)
@@ -1417,7 +1417,7 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
   * [XDA thread](https://forum.xda-developers.com/t/gapps-arm64-flamegapps-for-android-10-0-11-0-12-0-12-1.4020917/)
   * [Download](https://flamegapps.github.io/download#downloads)
 * [Fossapps creator](https://un.pixel-fy.com/)
-  * [Github](https://github.com/wacko1805/Fossapps-creator) ⭐ 48 | 🐛 2 | 🌐 HTML | 📅 2024-03-01
+  * [Github](https://github.com/wacko1805/Fossapps-creator) ⭐ 49 | 🐛 2 | 🌐 HTML | 📅 2024-03-01
 * [LiteGapps](https://litegapps.site/)
   * [Github](https://github.com/litegapps)
   * [Gitlab](https://gitlab.com/litegapps)
@@ -1425,13 +1425,13 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
   * [Download](https://sourceforge.net/projects/litegapps/files/)
   * [Documentation](https://litegapps.site/documentation.html)
 * [microG](https://microg.org/) - A anti GAPPS, compatibility with Google Play Service apps without Google.
-  * [Github](https://github.com/microg/GmsCore) ⭐ 15,588 | 🐛 1,516 | 🌐 Java | 📅 2026-12-02
-  * [Wiki](https://github.com/microg/GmsCore/wiki) ⭐ 15,588 | 🐛 1,516 | 🌐 Java | 📅 2026-12-02
+  * [Github](https://github.com/microg/GmsCore) ⭐ 16,086 | 🐛 1,612 | 🌐 Java | 📅 2026-12-21
+  * [Wiki](https://github.com/microg/GmsCore/wiki) ⭐ 16,086 | 🐛 1,612 | 🌐 Java | 📅 2026-12-21
   * [LineageOS ROMs with microG](https://lineage.microg.org/)
   * [Download](https://microg.org/download.html)
   * [Alternative NanoDroid installation](https://nanolx.org/nanolx/nanodroid/)
 * [NikGApps](https://nikgapps.com/)
-  * [Create own configuration](https://github.com/nikgapps/config) ⭐ 238 | 🐛 1 | 📅 2026-12-02
+  * [Create own configuration](https://github.com/nikgapps/config) ⭐ 239 | 🐛 1 | 📅 2026-12-26
   * [XDA thread](https://forum.xda-developers.com/t/android-13-gapps-nikgapps-arm64.3915866/)
   * [Download](https://sourceforge.net/projects/nikgapps/files/)
   * [FAQ](https://nikgapps.com/faqs)
@@ -1440,9 +1440,9 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
   * [Download](http://downloads.codefi.re/jdcteam/javelinanddart/gapps)
   * [Download (Android TV)](http://downloads.codefi.re/jdcteam/javelinanddart/gapps/ATV)
 * [OpenGApps](https://opengapps.org/)
-  * [Github](https://github.com/opengapps/opengapps) ⭐ 5,976 | 🐛 29 | 🌐 Shell | 📅 2026-08-12
-  * [Wiki](https://github.com/opengapps/opengapps/wiki) ⭐ 5,976 | 🐛 29 | 🌐 Shell | 📅 2026-08-12
-  * [FAQ](https://github.com/opengapps/opengapps/wiki/FAQ) ⭐ 5,976 | 🐛 29 | 🌐 Shell | 📅 2026-08-12
+  * [Github](https://github.com/opengapps/opengapps) ⭐ 5,975 | 🐛 29 | 🌐 Shell | 📅 2026-08-12
+  * [Wiki](https://github.com/opengapps/opengapps/wiki) ⭐ 5,975 | 🐛 29 | 🌐 Shell | 📅 2026-08-12
+  * [FAQ](https://github.com/opengapps/opengapps/wiki/FAQ) ⭐ 5,975 | 🐛 29 | 🌐 Shell | 📅 2026-08-12
   * [XDA thread](https://forum.xda-developers.com/t/gapps-daily-open-gapps-for-android-all-android-versions-devices.3098071/)
   * [XDA thread development](https://forum.xda-developers.com/t/q-a-gapps-2015-06-01-open-gapps-for-android-5-1-5-0-4-4.3124506/)
 
@@ -1500,13 +1500,13 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 
 *Source code for some project related to Android AOSP.*
 
-* [Magisk](https://github.com/topjohnwu/Magisk) ⭐ 64,496 | 🐛 64 | 🌐 Kotlin | 📅 2026-11-24
-  * [Download](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,496 | 🐛 64 | 🌐 Kotlin | 📅 2026-11-24
+* [Magisk](https://github.com/topjohnwu/Magisk) ⭐ 65,295 | 🐛 73 | 🌐 Kotlin | 📅 2026-12-27
+  * [Download](https://github.com/topjohnwu/Magisk/releases) ⭐ 65,295 | 🐛 73 | 🌐 Kotlin | 📅 2026-12-27
   * [Installation instruction](https://topjohnwu.github.io/Magisk/install.html)
   * [Documentation](https://topjohnwu.github.io/Magisk/)
 * [Android AOSP mirror Github](https://github.com/aosp-mirror/platform_development) ⚠️ Archived
 * [LineageOS Source Device Tree Template](https://github.com/imasaru/android_device_tree_template) ⭐ 101 | 🐛 0 | 🌐 Shell | 📅 2021-12-05 - Build device trees and port custom ROMs and recoveries to new devices easily with this template.
-* [Example commit to log device startup](https://github.com/aoleary/device_lge_g4-common/commit/073490b8a5056d5d59c2bea04d6648f423db3a35) ⭐ 8 | 🐛 1 | 🌐 C++ | 📅 2026-12-03
+* [Example commit to log device startup](https://github.com/aoleary/device_lge_g4-common/commit/073490b8a5056d5d59c2bea04d6648f423db3a35) ⭐ 8 | 🐛 0 | 🌐 C++ | 📅 2026-12-31
 * [Android dummy trees](https://github.com/AndroidBlobs/) - Device & kernel repositories as reference for many devices.
 * [android-linux-stable (archive)](https://github.com/android-linux-stable)
 * [Minimal manifest for TWRP](https://github.com/minimal-manifest-twrp)
@@ -1525,20 +1525,20 @@ There are also nice complete guide in videos available at [channel\_videos.md](c
 
 ## Related awesome
 
-* [awesome-android-ui](https://github.com/wasabeef/awesome-android-ui#readme) ⭐ 58,774 | 🐛 44 | 📅 2026-06-05 - List of Android UI/UX Libraries
-* [Awesome Java](https://github.com/akullpp/awesome-java) ⭐ 49,692 | 🐛 60 | 📅 2026-09-23
-* [awesome-shell](https://github.com/alebcay/awesome-shell#readme) ⭐ 38,060 | 🐛 197 | 📅 2025-08-28 - A curated list of awesome command-line frameworks, toolkits, guides and gizmos.
-* [git-tips](https://github.com/git-tips/tips#readme) ⭐ 21,722 | 🐛 5 | 🌐 JavaScript | 📅 2026-10-31 - Collection of git-tips.
-* [awesome-android](https://github.com/JStumpp/awesome-android#readme) ⭐ 12,509 | 🐛 3 | 📅 2026-11-22 - For Android application development.
-* [android-security-awesome](https://github.com/ashishb/android-security-awesome#readme) ⭐ 9,875 | 🐛 0 | 🌐 Makefile | 📅 2026-11-30 - A collection of android security related resources.
-* [Git and Git Flow Cheat Sheet](https://github.com/arslanbilal/git-cheat-sheet#readme) ⭐ 7,500 | 🐛 0 | 📅 2026-11-05 - Collection of git commands with descriptions.
-* [awesome-reverse-engineering](https://github.com/alphaSeclab/awesome-reverse-engineering/blob/master/Readme_full_en.md) ⭐ 5,236 | 🐛 11 | 📅 2021-09-01
+* [awesome-android-ui](https://github.com/wasabeef/awesome-android-ui#readme) ⭐ 59,252 | 🐛 44 | 📅 2026-06-05 - List of Android UI/UX Libraries
+* [Awesome Java](https://github.com/akullpp/awesome-java) ⭐ 49,913 | 🐛 104 | 📅 2026-09-23
+* [awesome-shell](https://github.com/alebcay/awesome-shell#readme) ⭐ 38,181 | 🐛 205 | 📅 2025-08-28 - A curated list of awesome command-line frameworks, toolkits, guides and gizmos.
+* [git-tips](https://github.com/git-tips/tips#readme) ⭐ 21,708 | 🐛 5 | 🌐 JavaScript | 📅 2026-10-31 - Collection of git-tips.
+* [awesome-android](https://github.com/JStumpp/awesome-android#readme) ⭐ 12,579 | 🐛 0 | 📅 2027-01-01 - For Android application development.
+* [android-security-awesome](https://github.com/ashishb/android-security-awesome#readme) ⭐ 9,951 | 🐛 15 | 🌐 Makefile | 📅 2026-12-28 - A collection of android security related resources.
+* [Git and Git Flow Cheat Sheet](https://github.com/arslanbilal/git-cheat-sheet#readme) ⭐ 7,505 | 🐛 0 | 📅 2026-12-25 - Collection of git commands with descriptions.
+* [awesome-reverse-engineering](https://github.com/alphaSeclab/awesome-reverse-engineering/blob/master/Readme_full_en.md) ⭐ 5,269 | 🐛 11 | 📅 2021-09-01
 * [awesome-linux](https://github.com/inputsh/awesome-linux#readme) ⚠️ Archived - Collections of Linux & GNU\Linux resources.
-* [awesome-reversing](https://github.com/tylerha97/awesome-reversing) ⭐ 4,526 | 🐛 20 | 📅 2023-08-19
+* [awesome-reversing](https://github.com/tylerha97/awesome-reversing) ⭐ 4,534 | 🐛 22 | 📅 2023-08-19
 * [awesome-c](https://github.com/inputsh/awesome-c) ⚠️ Archived - A curated list of C good stuff.
-* [awesome-git](https://github.com/dictcp/awesome-git#readme) ⭐ 2,985 | 🐛 143 | 📅 2026-10-23 - Ressources for learning how to use Git.
+* [awesome-git](https://github.com/dictcp/awesome-git#readme) ⭐ 3,002 | 🐛 178 | 📅 2026-10-23 - Ressources for learning how to use Git.
 * [awesome-make](https://github.com/adelarsq/awesome-make#readme) ⭐ 73 | 🐛 2 | 📅 2025-06-20 - Collections of Make resources.
-* [Reverse-Engineering](https://github.com/OshekharO/Reverse-Engineering) ⭐ 45 | 🐛 0 | 🌐 HTML | 📅 2026-04-03 - List resources about reverse engineering.
+* [Reverse-Engineering](https://github.com/OshekharO/Reverse-Engineering) ⭐ 46 | 🐛 0 | 🌐 HTML | 📅 2026-04-03 - List resources about reverse engineering.
 * [osm0sis' Odds and Ends](https://forum.xda-developers.com/t/tools-zips-scripts-osm0sis-odds-and-ends-multiple-devices-platforms.2239421/)
 * [Temblast Android Applications, Tools and Patches](https://www.temblast.com/android.htm)
 * [Guide Ride-From a Newbie to a Dev, Get all you need here](https://forum.xda-developers.com/t/lists-guide-ride-from-a-newbie-to-a-dev-get-all-you-need-here.2281656/#post-41491514)
@@ -1559,4 +1559,4 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
